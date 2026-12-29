@@ -1,0 +1,13 @@
+{
+  "name": "node-rat-dashboard-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local-only device inventory dashboard demo",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "helmet": "^8.0.0"
+  }
+}

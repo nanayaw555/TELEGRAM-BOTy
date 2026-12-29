@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#071321">
+  <title>NODE // Device Console</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <aside class="sidebar">
+    <a class="brand" href="#"><span class="brand-mark">N</span><span>NODE<span class="muted"> / CONSOLE</span></span></a>
+    <div class="side-label">WORKSPACE</div>
+    <a class="nav active" href="#"><span>▦</span> Overview</a>
+    <a class="nav" href="#devices"><span>◈</span> Devices <b>04</b></a>
+    <a class="nav" href="#activity"><span>≋</span> Activity</a>
+    <div class="side-label side-lower">SYSTEM</div>
+    <a class="nav" href="#about"><span>⚙</span> Settings</a>
+    <div class="side-bottom"><span class="pulse"></span><div><strong>LOCAL DEMO</strong><small>No remote control enabled</small></div></div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div><div class="eyebrow">WORKSPACE / OVERVIEW</div><h1>Device overview</h1></div>
+      <div class="top-actions"><span class="live"><i></i> DEMO ONLINE</span><div class="avatar">IC</div></div>
+    </header>
+
+    <section class="welcome">
+      <div><div class="eyebrow cyan">MONITORING WORKSPACE</div><h2>Welcome back, <em>Operator.</em></h2><p>Review your registered lab devices and recent activity.</p></div>
+      <div class="welcome-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="core">N</div></div>
+    </section>
+
+    <section class="stats">
+      <article class="stat-card"><div class="stat-head">REGISTERED DEVICES <span>◈</span></div><div class="stat-value">04</div><div class="stat-foot"><span class="cyan-text">+1</span> this week</div></article>
+      <article class="stat-card"><div class="stat-head">ONLINE NOW <span>◉</span></div><div class="stat-value">03</div><div class="stat-foot"><span class="green-text">75%</span> availability</div></article>
+      <article class="stat-card"><div class="stat-head">RECENT EVENTS <span>≋</span></div><div class="stat-value">18</div><div class="stat-foot">In the last 24 hours</div></article>
+      <article class="stat-card"><div class="stat-head">WORKSPACE STATUS <span>◇</span></div><div class="stat-value status-value">Healthy</div><div class="stat-foot"><span class="green-text">●</span> Local demo mode</div></article>
+    </section>
+
+    <section class="content-grid" id="devices">
+      <article class="panel devices-panel">
+        <div class="panel-head"><div><div class="eyebrow">INVENTORY</div><h3>Registered devices</h3></div><button class="outline-btn" id="refreshBtn">↻ Refresh</button></div>
+        <div class="table-wrap"><table><thead><tr><th>DEVICE</th><th>PLATFORM</th><th>STATUS</th><th>LAST SEEN</th></tr></thead>
+        <tbody id="deviceRows"></tbody></table></div>
+        <div class="panel-note">Sample records only. This dashboard does not connect to or control devices.</div>
+      </article>
+      <article class="panel activity-panel" id="activity">
+        <div class="panel-head"><div><div class="eyebrow">TIMELINE</div><h3>Recent activity</h3></div><span class="tiny-tag">DEMO DATA</span></div>
+        <div class="timeline" id="timeline"></div>
+      </article>
+    </section>
+
+    <section class="panel lower-panel" id="about">
+      <div class="lower-icon">⌘</div><div><div class="eyebrow">PRIVACY BY DESIGN</div><h3>Local dashboard demonstration</h3><p>This starter includes a local web server and sample interface. It has no agent, command execution, keylogging, file extraction, persistence, or covert access functionality.</p></div>
+      <span class="safe-chip">● LOCAL ONLY</span>
+    </section>
+    <footer>NODE CONSOLE <span>VERSION 1.0.0</span><span>BUILT FOR CONTROLLED LAB DEMONSTRATIONS</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
